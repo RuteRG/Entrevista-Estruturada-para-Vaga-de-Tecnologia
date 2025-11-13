@@ -1,0 +1,1 @@
+# Entrevista-Estruturada-para-Vaga-de-Tecnologia
